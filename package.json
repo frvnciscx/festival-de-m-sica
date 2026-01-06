@@ -1,0 +1,33 @@
+{
+  "name": "festival-de-musica",
+  "version": "1.0.0",
+  "description": "aprendiendo sass y npm",
+  "keywords": [
+    "SASS",
+    "NPM",
+    "GuLp"
+  ],
+  "homepage": "https://github.com/frvnciscx/festival-de-m-sica#readme",
+  "bugs": {
+    "url": "https://github.com/frvnciscx/festival-de-m-sica/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/frvnciscx/festival-de-m-sica.git"
+  },
+  "license": "ISC",
+  "author": "frvnciscx",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "sass": "sass --watch src/scss:dist/css",
+    "dev": "gulp dev"
+  },
+  "devDependencies": {
+    "gulp-sass": "^6.0.1",
+    "sass": "^1.97.1"
+  },
+  "dependencies": {
+    "gulp": "^5.0.1"
+  }
+}
